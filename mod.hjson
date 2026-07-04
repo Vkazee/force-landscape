@@ -1,0 +1,27 @@
+#the mod name as displayed in-game
+displayName: "Force Landscape Toggle"
+
+#the internal name of your mod
+name: "force-landscape-toggle"
+
+#your name
+author: "Vkazee"
+
+#the fully qualified main class of the mod
+main: "forcelandscape.ForceLandscapeMod"
+
+#the mod description as seen in the mod dialog
+description: "Added a manual option in Settings to force landscape mode on Android/iOS, without having to change the phone's rotation settings."
+
+#the mod version
+version: 1.0
+
+#the minimum game build required to run this mod
+minGameVersion: 158
+
+#this is a java mod
+java: true
+
+#this mod is client-side only (settings UI toggle), doesn't affect gameplay/
+#content, so it should NOT be required for multiplayer compatibility checks
+hidden: true
