@@ -14,7 +14,7 @@ main: "forcelandscape.ForceLandscapeMod"
 description: "Added a manual option in Settings to force landscape mode on Android/iOS, without having to change the phone's rotation settings."
 
 #the mod version
-version: 1.0
+version: 1.1
 
 #the minimum game build required to run this mod
 minGameVersion: 158
